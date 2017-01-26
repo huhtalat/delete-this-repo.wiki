@@ -10,4 +10,4 @@ Tämä on harjoitustyön etusivu
 
 * huhtalat
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/vaatimusmaarittely-runko/vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/c6aadf761a057222debef9ff41392eef088f652c/vaatimusmaarittely-runko/vaatimusmaarittely.md)
