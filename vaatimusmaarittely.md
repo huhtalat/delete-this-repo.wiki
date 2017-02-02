@@ -24,13 +24,7 @@ Tehtävänä on luoda digitaalinen ratkaisu opinnäytetyön arviointiin. Vaatimu
 
 ### Palvelukuvaus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+Palvelun tehtävä on pystyä arvioimaan opinnäytetyö digitaalisesti. Tämä nykyinen käytäntö JAMKissa on jo vanha käytäntö. Palvelussa asiakas eli opiskelija lähettää opinnäytetyönsä sähköisenä. Koulutusvastaava esitarkistaa opinnäytetyön ja määrittelee korjattavat kohteet. Seurauksena opiskelija korjaa opinnäytetyön ja koulutusvastaava joko hyväksyy tai laittaa uuden korjauspyynnön. Kun opinnäytetyö on hyväksytty, siirrytään arviointiin. Arvioinnin tekijät ovat opiskelija (itseisarviointi), vertaisopiskelija (vertaisarvointi), koulutusvastaavan arviointi, tilaajan eli asiakkaan arviointi ja kahden opettajaohjaajan arvioinnit. Asteikkona pisteet ovat 1-5. Itseisarvioinnin ja vertaisen arviointi vastaisivat koulutusvastaavan arviointia. Koulutusvastaavalla, opettajaohjaajilla ja tilaajilla olisi yhtä suuri painotus arvioinnissa. Ohjelman päätavoite on olla selkeä, yksinkertainen, nopea ja tehokas. Aluksi opiskelija määrittää sidosryhmän koulutusvastaavan kanssa. Jokaiselle luodaan ID:t arviointia ja turvallisuutta varten. Arviointitaulukon lopussa olisi vain yksi kiinteä kenttä jonne voisi perustella arvioinnin. 
 
 ### Vaatimusmäärittelytyön tilaaja
 
