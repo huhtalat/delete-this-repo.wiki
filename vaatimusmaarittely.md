@@ -32,7 +32,7 @@ Palvelun tehtävä on pystyä arvioimaan opinnäytetyö digitaalisesti. Tämä n
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Vaatimusmäärittelytyön tilaajana toimii JAMK tai/ja muut organisaatiot.
 
 ### Vaatimusmäärittelyn toimittaja
 
