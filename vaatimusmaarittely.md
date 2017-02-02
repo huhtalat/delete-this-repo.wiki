@@ -36,7 +36,7 @@ Vaatimusmäärittelytyön tilaajana toimii JAMK tai/ja muut organisaatiot.
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+1. vuoden Ohjelmistotekniikan opiskelija JAMKista, Toni Huhtala.
 
 ## Asiakastarina
 
