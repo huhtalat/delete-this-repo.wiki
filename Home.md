@@ -9,5 +9,5 @@ Tämä on harjoitustyön etusivu
 ## Tiedot
 
 * huhtalat
-* Versionumero 0.11
+* Versionumero 0.12
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
