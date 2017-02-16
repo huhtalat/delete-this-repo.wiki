@@ -150,7 +150,7 @@ kivi
 Tässä yksinkertainen malli käyttöliittymästä. Asiakas luo tunnukset palveluun. Opettajilla on tunnukset valmiina.
 Koulutusvastaava jakaa tunnukset opparintilaajalle.
 
-![](https://www.fluidui.com/editor/live/preview/p_pbSMmk1t3SQl6PsxFZNqXL3pukMBhupn.1487268091995)
+[Palvelu MockUp-prototyyppi] (https://www.fluidui.com/editor/live/preview/p_pbSMmk1t3SQl6PsxFZNqXL3pukMBhupn.1487268091995)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
