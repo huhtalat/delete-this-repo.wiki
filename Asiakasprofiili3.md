@@ -13,4 +13,4 @@
  * Mahdollinen asiakas
 
 ### Välineet ja vehkeet:
- * Andyn skitta on huhujen mukaan kiertänyt maailman ympäri. Lisäksi hänet on nähty Hanoi Rocksin keikalla.
+ * Andyn skeba on huhujen mukaan kiertänyt maailman ympäri. Lisäksi hänet on nähty Hanoi Rocksin keikalla.
