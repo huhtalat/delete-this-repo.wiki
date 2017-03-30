@@ -1,2 +1,2 @@
 ## Asiakaspolku
-![](http://imgur.com/xtOWxzJ)
+![](http://i.imgur.com/xtOWxzJ.png)
