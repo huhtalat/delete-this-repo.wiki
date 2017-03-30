@@ -42,9 +42,9 @@ Toni Huhtala.
 
 Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa saada työnsä arviointiin. Paavo lähettää opinnäytetyönsä opinnäytetyöarviointijärjestelmään. Järjestelmä lähettää työn jokaiselle arvioijalle. He käyvät työn läpi ja antavat arvosansa. Paavo antaa vielä itselleen arvosanan työstään. Arvosanoista otetaan keskiarvo painotuksen mukaan.
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät ja profiilikuvaukset
 
-https://github.com/huhtalat/delete-this-repo/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset
+* https://github.com/huhtalat/delete-this-repo/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset
 
 ## Asiakaspolku (Customer Journey)
 
