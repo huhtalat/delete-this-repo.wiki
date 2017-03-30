@@ -44,13 +44,7 @@ Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-shsdh
-
-## Sidosryhmäkuva (Stakeholder map)
-
-Tässä on sidosryhmäkuva.
-
-![](https://i.imgur.com/cRQQvyf.png)
+https://github.com/huhtalat/delete-this-repo/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset
 
 ## Asiakaspolku (Customer Journey)
 
