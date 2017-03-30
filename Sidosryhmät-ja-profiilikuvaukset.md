@@ -13,7 +13,7 @@
  * Arvo: Maanläheinen ja vanhoollinen
 
 ### Ryhmä/segmentti:
- * Mahdollinen asiakas
+ * Opinnäytetyön tekijä
 
 ### Välineet ja vehkeet:
  * Töissä hän käyttää metsälaitteita ja vempaimia, joiden avulla hän tekee muistiinpanoja.
@@ -29,7 +29,7 @@
  * Arvo: Sisukkuus, teknologia, rehellisyys.
 
 ### Ryhmä/segmentti:
- * Mahdollinen asiakas
+ * Mahdollinen vertaisarvioija
 
 ### Välineet ja vehkeet:
  * Opiskeluissaan hän käyttää tietokonejuttuja. Lisätäkseni hän voitti lajissa Packet tracer ensimmäisen olympiakultansa vuonna 2016.
@@ -46,7 +46,7 @@
  * Arvo: Hedonismi.
 
 ### Ryhmä/segmentti:
- * Mahdollinen asiakas
+ * Mahdollinen vertaisarvioija
 
 ### Välineet ja vehkeet:
  * Andyn skeba on huhujen mukaan kiertänyt maailman ympäri. Lisäksi hänet on nähty Hanoi Rocksin keikalla.
@@ -67,3 +67,54 @@
 
 ### Välineet ja vehkeet:
  * Timo omaa hyvin vahvan mikrofonin käytön. Hänellä onkin aina mikki matkassa. Hiomakone on hänelle erittäin tuttu.
+
+#Profiili5.
+
+![](https://c1.staticflickr.com/1/740/20734761216_5b331d16e9_b.jpg)
+
+* Pekka Paha
+ * Pekka on 30 vuotias häkkeri, joka haluaa vain tehdä pahaa ja haittaohjelmia.
+ * Pekka hallitsee Linux Kalin käytön.
+ * Pekka on yhteiskunnan ulkopuolella.
+
+ * Arvo: paheellisuus.
+
+### Ryhmä/segmentti:
+ * Haitantekijä (ulkopuolinen)
+
+### Välineet ja vehkeet:
+ * Pekka hallitsee Linuxin (Kali) käytön kuin omat taskunsa.
+
+#Profiili6.
+
+![](https://c1.staticflickr.com/1/740/20734761216_5b331d16e9_b.jpg)
+
+* Mara
+ * Mara on 30 vuotias työnantaja suuressa yrityksessä.
+ * Hän on kiireinen bisnismies.
+ * Mara hallitsee ajankäytön.
+
+ * Arvo: sisukkuus.
+
+### Ryhmä/segmentti:
+ * Opinnäytetyön tilaaja
+
+### Välineet ja vehkeet:
+ * Maralla on iso musta salkku oikeassa kädessään.
+
+#Profiili7.
+
+![](https://c1.staticflickr.com/1/740/20734761216_5b331d16e9_b.jpg)
+
+* Oona
+ * Oona on 42 vuotias tietoturva-alan osaaja.
+ * Hän opettaa Jamkissa.
+ * Oona tykkää harrastaa tietokonejuttuja.
+
+ * Arvo: hedonismi.
+
+### Ryhmä/segmentti:
+ * Mahdollinen ohjaaja
+
+### Välineet ja vehkeet:
+ * Oonan voi nähdä hirvimetsällä koodaamassa pythonia tai lintujahdissa lukemassa mikrobittiä.
