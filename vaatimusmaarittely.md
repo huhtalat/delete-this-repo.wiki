@@ -49,7 +49,7 @@ Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa 
 ## Asiakaspolku
 
 Asiakaspolkukuva
-* !(https://github.com/huhtalat/delete-this-repo/wiki/Asiakaspolku)
+* [](https://github.com/huhtalat/delete-this-repo/wiki/Asiakaspolku)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
