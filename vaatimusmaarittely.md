@@ -23,7 +23,7 @@
 
 ## Johdanto
 
-Tehtävänä on luoda digitaalinen ratkaisu opinnäytetyön arviointiin. Vaatimusmäärittelyssä pohditaan ratkaisuun liittyviä asioita. Kyseisen tehtävän antoi Karo Saharinen.
+Tehtävänä on luoda digitaalinen ratkaisu opinnäytetyön arviointiin. Vaatimusmäärittelyssä pohditaan ratkaisuun liittyviä asioita. Kyseisen tehtävän antoi Karo Saharinen. Karo tarvitsee vielä käyttöliittymän sivuille.
 
 
 ### Palvelukuvaus
@@ -40,7 +40,7 @@ Toni Huhtala.
 
 ## Asiakastarina
 
-shdh
+Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa saada työnsä arviointiin. Paavo lähettää opinnäytetyönsä opinnäytetyöarviointijärjestelmään. Järjestelmä lähettää työn jokaiselle arvioijalle. He käyvät työn läpi ja antavat arvosansa. Paavo antaa vielä itselleen arvosanan työstään. Arvosanoista otetaan keskiarvo painotuksen mukaan.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
