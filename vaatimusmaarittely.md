@@ -32,11 +32,11 @@ Palvelun tehtävä on pystyä arvioimaan opinnäytetyö digitaalisesti. Tämä n
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Vaatimusmäärittelytyön tilaajana toimii JAMK tai/ja muut organisaatiot.
+Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
-1. vuoden Ohjelmistotekniikan opiskelija JAMKista, Toni Huhtala.
+Toni Huhtala.
 
 ## Asiakastarina
 
