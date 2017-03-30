@@ -46,11 +46,10 @@ Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa 
 
 * https://github.com/huhtalat/delete-this-repo/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku
 
-pälälä
-
-(https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fhuhtalat%2Fdelete-this-repo%2Fmaster%2FUntitled%2520Diagram.xml)
+Asiakaspolkukuva
+* https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fhuhtalat%2Fdelete-this-repo%2Fmaster%2FUntitled%2520Diagram.xml
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
