@@ -58,13 +58,16 @@ Nanonaona
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
+| GUWUQ001 | Vain Jamkin opiskelijatunnuksilla järjestelmään kirjautuminen | ominaisuus | Toni Huhtala | 
+| GUWUQ002 | Opettaja voi kirjautua vain tunnuksilla sisään | ominaisuus | Toni Huhtala | 
+| GUWUQ003 | Tilaaja voi kirjautua vain tunnuksilla sisään (hetkelliset tunnukset), jotka hän saa Jamkilta | ominaisuus | Toni Huhtala | 
+| GUWUQ004 | Opiskelijalla mahdollisuus seurata prosessin etenemistä | ominaisuus | Toni Huhtala | 
+| GUWUQ005 | Palveluun ei voida ladata liian isoa tiedostoa kerrallaan tai useaa tiedostoa | ominaisuus | Toni Huhtala |
+| GUWUQ006 | Palvelu lähettää ilmoituksen muutoksesta | ominaisuus | Toni Huhtala |
+| GUWUQ007 | Käyttäjä voi vaihtaa salasanansa | ominaisuus | Toni Huhtala |
+| GURUQ008 | Vain ohjaaja pääse lisäämään ja muokkaamaan aikataulullisia päivämääriä | käyttöoikeudet | Toni Huhtala |
+| GURUQ009 | Vain ohjaaja voi merkata työnn täysin valmiiksi | käyttöoikeudet | Toni Huhtala |
+| GURUQ010 | Tilaajan antaessa lopullisen arvioinnin työstä häneltä katoaa käyttöoikeudet | käyttöoikeudet | Toni Huhtala |
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
