@@ -29,10 +29,10 @@ Näitä käyttötapauksia voidaan käyttää hyväksyntätesteinä
 | Testi | Testin lähde | Vastuullinen |
 |:-:|:-:|:-:|
 | Testitapaus 1 | Use Case 1 | Toni Huhtala |
-| Testitapaus 2 |  | Toni Huhtala |
-| Testitapaus 3 | Vain Jamkin opiskelijatunnuksilla järjestelmään kirjautuminen | Toni Huhtala |
+| Testitapaus 2 | SAP002 (https://github.com/huhtalat/delete-this-repo/wiki/vaatimusmaarittely#suorituskyky-performance)| Toni Huhtala |
+| Testitapaus 3 | SAP003 | Toni Huhtala |
 
 ## Aikataulu
-|Status| |
+|Status| Tulos |
 |:-:|:-:|
 | Hyväksytty/Hylätty | Hyväksytty |
