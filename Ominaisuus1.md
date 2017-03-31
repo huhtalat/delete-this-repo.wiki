@@ -29,7 +29,7 @@ Näitä käyttötapauksia voidaan käyttää hyväksyntätesteinä
 | Testi | Testin lähde | Vastuullinen |
 |:-:|:-:|:-:|
 | [Testitapaus 1](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus1) | [Use Case 1](https://github.com/huhtalat/delete-this-repo/wiki/Yleiset-k%C3%A4ytt%C3%B6tapaukset) | Toni Huhtala |
-| [Testitapaus 2](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus1) | [SAP002](https://github.com/huhtalat/delete-this-repo/wiki/vaatimusmaarittely#suorituskyky-performance) | Toni Huhtala |
+| [Testitapaus 2](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus2) | [SAP002](https://github.com/huhtalat/delete-this-repo/wiki/vaatimusmaarittely#suorituskyky-performance) | Toni Huhtala |
 
 
 ## Aikataulu
