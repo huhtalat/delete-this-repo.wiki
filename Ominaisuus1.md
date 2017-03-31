@@ -30,7 +30,7 @@ Näitä käyttötapauksia voidaan käyttää hyväksyntätesteinä
 |:-:|:-:|:-:|
 | Testitapaus 1 | Use Case 1 | Toni Huhtala |
 | Testitapaus 2 | [SAP002](https://github.com/huhtalat/delete-this-repo/wiki/vaatimusmaarittely#suorituskyky-performance) | Toni Huhtala |
-| Testitapaus 3 | SAP003 | Toni Huhtala |
+| Testitapaus 3 | [SAP003](https://github.com/huhtalat/delete-this-repo/wiki/vaatimusmaarittely#suorituskyky-performance) | Toni Huhtala |
 
 ## Aikataulu
 |Status| Tulos |
