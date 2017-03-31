@@ -9,6 +9,7 @@
 * [Vaatimusmäärittelyn toimittaja](#vaatimusm%C3%A4%C3%A4rittelyn-toimittaja)
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
+* [Touchpoint](#touchpoint)
 * [Asiakaspolku](#asiakaspolku)
 * [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia-general-requirements)
@@ -47,6 +48,9 @@ Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa 
 ## Sidosryhmät ja profiilikuvaukset
 
 * https://github.com/huhtalat/delete-this-repo/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset
+
+## Touchpoint
+[Touchpoint](https://github.com/huhtalat/delete-this-repo/wiki/Touchpoint)
 
 ## Asiakaspolku
 
