@@ -147,14 +147,6 @@ Koulutusvastaava jakaa tunnukset opparintilaajalle.
 | 1.8.2017 [Ominaisuus 1](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus1) | Edistymisen seuranta | Toni Huhtala | Elintärkeä |
 | 1.9.2017 [Ominaisuus 2](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus2) | Valmiin työn arviointi | Toni Huhtala | Elintärkeä |
 
- 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 # Testauksen vaatimukset (Testing requirements)
 
@@ -171,10 +163,8 @@ ER-kaavio
 
 
 # Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
+  * Suorituskykyvaatimukset -> Testaustarve
+  * [Suorituskyky?](#suorituskyky-performance)
 
 
 *Lähteet*
