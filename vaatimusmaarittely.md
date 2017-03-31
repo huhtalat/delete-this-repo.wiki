@@ -4,14 +4,14 @@
 ## Sisällysluettelo
 
 * [Johdanto](#johdanto)
-* [Palvelukuvaus](#palvelunkuvaus)
+* [Palvelukuvaus](#palvelukuvaus)
 * [Vaatimusmäärittelytyön tilaaja](#vaatimusm%C3%A4%C3%A4rittelyty%C3%B6n-tilaaja)
 * [Vaatimusmäärittelyn toimittaja](#vaatimusm%C3%A4%C3%A4rittelyn-toimittaja)
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
 * [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
+* [Asiakaspolku](#asiakaspolku)
+* [Yleiset käyttötapaukset](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
