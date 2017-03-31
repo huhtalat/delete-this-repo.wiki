@@ -154,11 +154,11 @@ Koulutusvastaava jakaa tunnukset opparintilaajalle.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| [TETA001](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus1) | Suoritettujen kohtien raksittaminen ja sen näkyminen muille palvelun sisällä | Testattavuus | Toni Huhtala | 
+| [TETA002](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus2) | Suorituksia ei merkata ennen kuin opinnäytetyö on ladattu palveluun | Testattavuus | Vesku Loiri | 
+| [TETA003](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus3) | Testataan, että tunnukset ovat käyttäjäkohtaisia | Testattavuus | Spede Pasanen | 
+| [TETA004](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus4) | Vain ohjaaja pääse lisäämään ja muokkaamaan aikataulullisia päivämääriä | Testattavuus | Uuno Turhapuro | 
+| [TETA005](https://github.com/huhtalat/delete-this-repo/wiki/Testitapaus5) | Palvelua pystytään käyttämään mobiililaitteella | Testattavuus | Jorma Uotinen | 
 
 
 
