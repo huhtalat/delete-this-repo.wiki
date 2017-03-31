@@ -130,7 +130,7 @@ https://github.com/huhtalat/delete-this-repo/wiki/Yleiset-k%C3%A4ytt%C3%B6tapauk
 Tässä yksinkertainen malli käyttöliittymästä. Asiakas luo tunnukset palveluun. Opettajilla on tunnukset valmiina.
 Koulutusvastaava jakaa tunnukset opparintilaajalle.
 
-[Palvelu MockUp-prototyyppi] (https://www.fluidui.com/editor/live/preview/p_pbSMmk1t3SQl6PsxFZNqXL3pukMBhupn.1487268091995)
+[Palvelu MockUp-prototyyppi](https://www.fluidui.com/editor/live/preview/p_pbSMmk1t3SQl6PsxFZNqXL3pukMBhupn.1487268091995)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
@@ -148,13 +148,6 @@ Koulutusvastaava jakaa tunnukset opparintilaajalle.
 | 1.8.2017 [Ominaisuus 1](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus1) | Edistymisen seuranta | Toni Huhtala | Elintärkeä |
 | 1.9.2017 [Ominaisuus 2](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus2) | Valmiin työn arviointi | Toni Huhtala | Elintärkeä |
 
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
