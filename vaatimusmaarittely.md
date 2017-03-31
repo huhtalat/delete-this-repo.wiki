@@ -69,9 +69,10 @@ https://github.com/huhtalat/delete-this-repo/wiki/Yleiset-k%C3%A4ytt%C3%B6tapauk
 | GUWUQ005 | Palveluun ei voida ladata liian isoa tiedostoa kerrallaan tai useaa tiedostoa | ominaisuus | Toni Huhtala |
 | GUWUQ006 | Palvelu lähettää ilmoituksen muutoksesta | ominaisuus | Toni Huhtala |
 | GUWUQ007 | Käyttäjä voi vaihtaa salasanansa | ominaisuus | Toni Huhtala |
+| GUWUQ008 | Suorituksia ei voi merkata ennen kuin opinnäytetyö on ladattu palveluun | ominaisuus | Toni Huhtala |
 | GURUQ008 | Vain ohjaaja pääse lisäämään ja muokkaamaan aikataulullisia päivämääriä | käyttöoikeudet | Toni Huhtala |
 | GURUQ009 | Vain ohjaaja voi merkata työnn täysin valmiiksi | käyttöoikeudet | Toni Huhtala |
-| GURUQ010 | Tilaajan antaessa lopullisen arvioinnin työstä häneltä katoaa käyttöoikeudet | käyttöoikeudet | Toni Huhtala| | GUWUQ011 | Suorituksia ei voi merkata ennen kuin opinnäytetyö on ladattu palveluun | ominaisuus | Toni Huhtala |
+| GURUQ010 | Tilaajan antaessa lopullisen arvioinnin työstä häneltä katoaa käyttöoikeudet | käyttöoikeudet | Toni Huhtala|
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
