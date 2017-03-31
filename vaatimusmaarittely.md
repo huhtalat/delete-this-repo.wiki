@@ -53,9 +53,7 @@ Asiakaspolkukuva
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-as
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+https://github.com/huhtalat/delete-this-repo/wiki/Yleiset-k%C3%A4ytt%C3%B6tapaukset
 
 
 ## Tuotteen yleisiä toiminnallisia vaatimuksia (General Requirements)
