@@ -32,3 +32,40 @@ Kuvataan käyttötapauksen esiehdot, mitä järjestelmä tietää, mitä tietoja
 
 ### Lopputulos
 Käyttäjä voi luoda uudet tunnukset, vaihtaa salasanan ja palauttaa sen.
+
+
+# Käyttötapaus 2
+
+## Opinnäytetyön arviointi
+Yleinen kuvaus kuinka antaa arviointi sivuilla ja ohjeita
+
+### Laatija Toni Huhtala
+ * 30.3.2017
+ * Prosessi kuvataan mihin käyttötapaus kuuluu.
+ * Opinnäytetyön arviointi prosessi
+
+### Käyttäjäroolit Kuvataan käyttötapauksen käyttäjäroolien oikeuksista
+ * rooli 1 ohjaaja luku- ja kirjoitusoikeudet
+ * rooli 2 vertainen luku- ja kirjoitusoikeudet
+ * rooli 3 koulutusvastaava kaikki oikeudet
+
+### Ehdot
+ * Kuvataan käyttötapauksen ehdot, mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
+ * Käsittelijä on kirjautuneena järjestelmään. Käsittelijä on syöttänyt asiakasnumeronsa. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+
+### Käyttötapauksen kuvaus
+ * 1 Arvioija kirjautuu järjestelmään.
+ * 2 Hän menee Arvioi sivulle.
+ * 3 Arvioija syöttää arvionsa työstä ja tallentaa tulokset (P1)
+ * 4 Hän muuttaa annettua arviointia (P2)
+ * 5 Hän jättää arvion antamatta
+
+### Poikkeukset
+ * P1 Järjestelmä varmistaa kysymällä arvioijalta. "haluatko muuttaa jo annettua arviointia?" Käyttäjä voi muokata vain omaa jätettyä arviointia.
+ * P2 Sähköpostiin tulee muistutus jos arvioija unohtaa käydä antamassa arviointinsa. Aikavälinä on 2 viikkoa sähköpostin saamisesta.
+
+### Käyttötiheys
+Käyttötapausta kuvataan käyttötapauksen määriä tarkastellen. Muutoksia tehdään noin 1-5/päivittäin.
+
+### Lopputulos
+Varmistutaan jokaisen käyttäjän arvioista ja niiden muokkausmahdollisuudesta. Arviointien tarkastelu ja muuttaminen helpompaa. 
