@@ -139,8 +139,6 @@ Koulutusvastaava jakaa tunnukset opparintilaajalle.
 | :-: | :-: | :-: |
 | [Ominaisuus 1](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus1) | Tärkeä | Ei pakollinen, mutta todella käytännöllinen |
 | [Ominaisuus 2](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus2) | Tärkeä | Pakollinen |
-| [Ominaisuus 3](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus3) | Tärkeä | Pakollinen |
-|
 
 
 ## Julkaisun suunnitelma
