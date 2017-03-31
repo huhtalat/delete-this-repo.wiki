@@ -189,7 +189,4 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+- |
