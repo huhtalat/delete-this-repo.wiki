@@ -162,11 +162,6 @@ Koulutusvastaava jakaa tunnukset opparintilaajalle.
 
 
 
-# Tunnistetut riskit ja testikohteet
-  * Suorituskykyvaatimukset -> Testaustarve
-  * [Suorituskyky?](#suorituskyky-performance)
-
-
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
