@@ -9,5 +9,5 @@ Tämä on harjoitustyön etusivu
 ## Tiedot
 
 * huhtalat
-* Versionumero 0.12
+* Versionumero 0.98("Delete-This-Repo")
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
