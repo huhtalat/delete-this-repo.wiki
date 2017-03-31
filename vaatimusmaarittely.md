@@ -147,19 +147,7 @@ Koulutusvastaava jakaa tunnukset opparintilaajalle.
 | 1.8.2017 [Ominaisuus 1](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus1) | Edistymisen seuranta | Toni Huhtala | Elintärkeä |
 | 1.9.2017 [Ominaisuus 2](https://github.com/huhtalat/delete-this-repo/wiki/Ominaisuus2) | Valmiin työn arviointi | Toni Huhtala | Elintärkeä |
 
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+ 
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
