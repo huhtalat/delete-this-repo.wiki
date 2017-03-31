@@ -51,10 +51,14 @@ Paavo Peruspetteri saa opinnäytetyönsä lähes valmiiksi (v0.99). Hän haluaa 
 Asiakaspolkukuva
 * https://github.com/huhtalat/delete-this-repo/wiki/Asiakaspolku
 
+## Yleiset käyttötapaukset (General Use Cases)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+as
 
-Nanonaona
+![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+
+
+## Tuotteen yleisiä toiminnallisia vaatimuksia (General Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -69,75 +73,54 @@ Nanonaona
 | GURUQ009 | Vain ohjaaja voi merkata työnn täysin valmiiksi | käyttöoikeudet | Toni Huhtala |
 | GURUQ010 | Tilaajan antaessa lopullisen arvioinnin työstä häneltä katoaa käyttöoikeudet | käyttöoikeudet | Toni Huhtala |
 
-## Yleiset käyttötapaukset (General Use Cases)
-
-as
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
-
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-hauki on kala?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-hauki on kala!
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| REC001 | Palvelua pystyy käyttämään mobiililaitteella | muu vaatimus | Toni Huhtala | 
+| REC002 | Palvelua tulee voida käyttää suomeksi, ruotsiksi, venäjäksi ja englanniksi | muu vaatimus | Toni Huhtala | 
+| REC003 | Palvelun pitää toimia kaikilla selaimilla | muu vaatimus | Toni Huhtala | 
+| REC004 | Palvelun tulee toimia koulun verkon ulkopuolella | muu vaatimus | Toni Huhtala | 
+| REC005 | Käyttäjän tiedon muuttaminen ja lisääminen tulee näkyä muille oikeutetuille 120 sekunnin kuluessa | muu vaatimus | Toni Huhtala | 
+
 
 ### Suorituskyky? (Performance)
 
-kakaka
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| SAP001 | Palvelun tulee kestää rasitusta 500 samanaikaista käyttäjää | Suorituskyky | Toni Huhtala | 
+| SAP002 | Palvelu ei saa hidastua samanaikaisista palveluun ladattavista tiedostoista eri käyttäjiltä | Suorituskyky | Toni Huhtala | 
+| SAP003 | Palvelussa tulee riittää muistikapasiteettia 20 vuodeksi | Suorituskyky | Toni Huhtala | 
+
 
 ### Luotettavuus?
 
-aoihoihsa
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| JEE001 | Tietokanta tulee olla varmuuskopioitu | Luotettavuus | Ylläpitäjä | 
+| JEE002 | Palvelussa ei saa olla mainoksia | Luotettavuus | Ylläpitäjä | 
+| JEE003 | Palvelussa ei saa olla sinne kuulumatonta materiaalia | Luotettavuus | Ylläpitäjä | 
 
 
 ### Tietoturva?
 
-hahaha
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| ROH001 | HTTPS salaus | Tietoturva | Ylläpitäjä | 
+| ROH002 | Tunnistautuminen | Tietoturva | Ylläpitäjä | 
+| ROH003 | Palvelun ohjelmakoodin ja tietokannan välillä oltava suojattu yhteys | Tietoturva | Ylläpitäjä | 
+| ROH004 | Tietojen kalastelua varten oltava suojakeino | Tietoturva | Ylläpitäjä | 
+| ROH005 | DoS-hyökkäystä vastaan oltava suojakeinoja | Tietoturva | Ylläpitäjä | 
+| ROH006 | CSRF-hyökkäyksiä vastaan oltava suojakeinoja | Tietoturva | Ylläpitäjä | 
 
 ### Käytettävyys
 
-kivi
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| JEU001 | Päivitettävyys mahdollisuus | Käytettävyys | Toni Huhtala | 
+| JEU002 | Monialustainen tuki | Käytettävyys | Toni Huhtala | 
+| JEU003 | Dynaaminen rakenne | Käytettävyys | Toni Huhtala | 
 
 
 ## Palvelu MockUp-prototyyppi
