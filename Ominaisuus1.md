@@ -7,7 +7,7 @@
 
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 Näitä käyttötapauksia voidaan käyttää hyväksyntätesteinä
-* https://github.com/huhtalat/delete-this-repo/wiki/Yleiset-k%C3%A4ytt%C3%B6tapaukset
+* [Käyttötapaukset 1&2](https://github.com/huhtalat/delete-this-repo/wiki/Yleiset-k%C3%A4ytt%C3%B6tapaukset)
 
 ## Mahdolliset käyttäjätarinat (User Storys)
 * Käyttäjänä haluan edistymisen olevan helposti nähtävillä. Sivujen tulee myös muistuttaa niiden päivittämisestä joka kerta.
